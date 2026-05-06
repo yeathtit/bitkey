@@ -14,7 +14,7 @@ aws-nitro-enclaves-cose = "0.5.2"
 aws-nitro-enclaves-image-format = "0.2.0"
 base64 = "0.22.1"
 ciborium = "0.2.2"
-openssl = "0.10.64"
+openssl = "0.10.79"
 serde = "1.0.208"
 serde_bytes = "0.11.15"
 sha2 = { version = "=0.9.9" }
